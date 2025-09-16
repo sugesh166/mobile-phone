@@ -1,0 +1,33 @@
+<h1><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mobile phone </title>
+</head>
+<body>
+    <img src="https://i.ytimg.com/vi/1VHEX-wZr6s/maxresdefault.jpg" alt="this is image" height="200">
+    <h1>mobile phone </h1>
+    <p>welcome to <span style="color: brown;">sugesh mobiles</span></p>
+    <P>all brand model mobiles phone sales and service</P>
+    <h3>all brand mobiles</h3>
+<ol>
+    <li>i phone</li>
+    <li>one plus</li>
+    <li>oppo</li>
+    <li>samsung</li>
+    <li>realme</li>
+    
+</ol>
+<h3>mobile accessories</h3>
+<ul>
+    <li>charger wire</li>
+    <li>back case</li>
+    <li>tempered glass</li>
+    <li>all model accessories available</li>
+</ul>
+<h2>for moer information,please</h2>
+<h2> contact us:9597967627</h2>
+</h2>
+</body>
+</html>
